@@ -5,6 +5,12 @@ app_description = "Topperprep"
 app_email = "test@gmail.com"
 app_license = "mit"
 
+
+scheduler_events = {
+    "daily": [
+        "topperprep.api.account_deletion.delete_inactive_accounts"
+    ]
+}
 # Apps
 # ------------------
 # on_login = "topperprep.api.auth.check_single_session"
