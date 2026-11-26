@@ -1,0 +1,62 @@
+{
+ "charts": [],
+ "content": "[{\"id\":\"dp5DTd4cC7\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">Questions</span>\",\"col\":12}},{\"id\":\"UndeSfJga2\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Platform Questions\",\"col\":7}},{\"id\":\"hxPkEfieE_\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"CCE / (GSSSB/GPSSB) Platform Questions\",\"col\":6}},{\"id\":\"IE3mfCIlly\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"GPRB / LRD Platform Questions\",\"col\":6}},{\"id\":\"xl4U5Ac7bl\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"GPSC Platform Questions\",\"col\":6}},{\"id\":\"rjfvrIvd2y\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"TET / TAT Platform Questions\",\"col\":6}},{\"id\":\"-RY7Jyfa67\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"fqOyjPez3a\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Institute Questions\",\"col\":4}},{\"id\":\"ZaQS_K7qHY\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Institute Exam Papers\",\"col\":4}},{\"id\":\"JTToTSLYSQ\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Question Reports\",\"col\":4}}]",
+ "creation": "2026-09-26 21:41:15.698840",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "list",
+ "idx": 0,
+ "indicator_color": "",
+ "is_hidden": 0,
+ "label": "Questions",
+ "links": [],
+ "modified": "2026-11-26 22:51:16.740293",
+ "modified_by": "Administrator",
+ "module": "Topperprep",
+ "name": "Questions",
+ "number_cards": [
+  {
+   "label": "Institute Exam Papers",
+   "number_card_name": "Institute Exam Papers"
+  },
+  {
+   "label": "Question Reports",
+   "number_card_name": "Question Reports"
+  },
+  {
+   "label": "Platform Questions",
+   "number_card_name": "Platform Questions"
+  },
+  {
+   "label": "CCE / (GSSSB/GPSSB) Platform Questions",
+   "number_card_name": "CCE / (GSSSB/GPSSB) Platform Questions"
+  },
+  {
+   "label": "GPRB / LRD Platform Questions",
+   "number_card_name": "GPRB / LRD Platform Questions"
+  },
+  {
+   "label": "GPSC Platform Questions",
+   "number_card_name": "GPSC Platform Questions"
+  },
+  {
+   "label": "TET / TAT Platform Questions",
+   "number_card_name": "TET / TAT Platform Questions"
+  },
+  {
+   "label": "Institute Questions",
+   "number_card_name": "Institute Questions"
+  }
+ ],
+ "owner": "Administrator",
+ "parent_page": "TopperPrep",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [],
+ "sequence_id": 27.0,
+ "shortcuts": [],
+ "title": "Questions"
+}

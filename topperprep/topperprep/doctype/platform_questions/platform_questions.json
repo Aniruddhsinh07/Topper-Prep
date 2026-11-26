@@ -105,7 +105,8 @@
   {
    "fieldname": "fact_data",
    "fieldtype": "Data",
-   "label": "Fact Data"
+   "label": "Fact Data",
+   "length": 1000
   },
   {
    "fieldname": "column_break_paoo",
@@ -164,7 +165,7 @@
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2026-09-24 22:25:41.587061",
+ "modified": "2026-11-25 21:59:57.121309",
  "modified_by": "Administrator",
  "module": "Topperprep",
  "name": "Platform Questions",

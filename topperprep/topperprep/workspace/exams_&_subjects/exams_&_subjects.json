@@ -1,0 +1,61 @@
+{
+ "charts": [],
+ "content": "[{\"id\":\"nHfUHwVY4O\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">Exams &amp; Subjects</span>\",\"col\":12}},{\"id\":\"QMqzXyrdbm\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Exams\",\"col\":6}},{\"id\":\"_QlSESxBdw\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Subjects\",\"col\":6}},{\"id\":\"YYOpwWfp2u\",\"type\":\"quick_list\",\"data\":{\"quick_list_name\":\"Exams\",\"col\":6}},{\"id\":\"Ju2-OfMYwl\",\"type\":\"quick_list\",\"data\":{\"quick_list_name\":\"Subjects\",\"col\":6}},{\"id\":\"6ZAITCsRFl\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Exam Goals\",\"col\":4}},{\"id\":\"1AqKxQp5jP\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"User Exam Goals\",\"col\":4}},{\"id\":\"W7qrltkr-2\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Exam Subject\",\"col\":4}}]",
+ "creation": "2026-09-25 22:39:03.486674",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "milestone",
+ "idx": 0,
+ "indicator_color": "",
+ "is_hidden": 0,
+ "label": "Exams & Subjects",
+ "links": [],
+ "modified": "2026-11-26 22:50:53.476927",
+ "modified_by": "Administrator",
+ "module": "Topperprep",
+ "name": "Exams & Subjects",
+ "number_cards": [
+  {
+   "label": "Exams",
+   "number_card_name": "Exams"
+  },
+  {
+   "label": "Subjects",
+   "number_card_name": "Subjects"
+  },
+  {
+   "label": "Exam Goals",
+   "number_card_name": "Exam Goals"
+  },
+  {
+   "label": "User Exam Goals",
+   "number_card_name": "User Exam Goals"
+  },
+  {
+   "label": "Exam Subject",
+   "number_card_name": "Exam Subject"
+  }
+ ],
+ "owner": "Administrator",
+ "parent_page": "TopperPrep",
+ "public": 1,
+ "quick_lists": [
+  {
+   "document_type": "Exams",
+   "label": "Exams",
+   "quick_list_filter": "[]"
+  },
+  {
+   "document_type": "Subjects",
+   "label": "Subjects",
+   "quick_list_filter": "[]"
+  }
+ ],
+ "roles": [],
+ "sequence_id": 26.0,
+ "shortcuts": [],
+ "title": "Exams & Subjects"
+}

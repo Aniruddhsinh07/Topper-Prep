@@ -1,0 +1,52 @@
+{
+ "charts": [
+  {
+   "chart_name": "Test Sessions - User",
+   "label": "Test Sessions - User"
+  }
+ ],
+ "content": "[{\"id\":\"MhVgxjz7h5\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">Test Mode</span>\",\"col\":12}},{\"id\":\"PTDlCZ26R2\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Test Sessions\",\"col\":7}},{\"id\":\"xwQnEkcipM\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"Test Sessions\",\"col\":12}},{\"id\":\"CDldAm6D__\",\"type\":\"chart\",\"data\":{\"chart_name\":\"Test Sessions - User\",\"col\":12}},{\"id\":\"-HjhnYoQ3D\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Test Session Questions\",\"col\":6}},{\"id\":\"vHtsxvBoA6\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Test Answers\",\"col\":6}}]",
+ "creation": "2026-09-27 21:56:32.598385",
+ "custom_blocks": [
+  {
+   "custom_block_name": "Test Sessions",
+   "label": "Test Sessions"
+  }
+ ],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "color-rank",
+ "idx": 0,
+ "indicator_color": "",
+ "is_hidden": 0,
+ "label": "Test Mode",
+ "links": [],
+ "modified": "2026-11-26 22:51:45.464519",
+ "modified_by": "Administrator",
+ "module": "Topperprep",
+ "name": "Test Mode",
+ "number_cards": [
+  {
+   "label": "Test Sessions",
+   "number_card_name": "Test Sessions"
+  },
+  {
+   "label": "Test Session Questions",
+   "number_card_name": "Test Session Questions"
+  },
+  {
+   "label": "Test Answers",
+   "number_card_name": "Test Answers"
+  }
+ ],
+ "owner": "Administrator",
+ "parent_page": "TopperPrep",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [],
+ "sequence_id": 29.0,
+ "shortcuts": [],
+ "title": "Test Mode"
+}

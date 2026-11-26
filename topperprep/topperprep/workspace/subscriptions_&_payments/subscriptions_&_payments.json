@@ -1,0 +1,62 @@
+{
+ "charts": [],
+ "content": "[{\"id\":\"jXYTMOQrW_\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">Subscriptions &amp; Payments</span>\",\"col\":12}},{\"id\":\"XjnGhypaD4\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"TopperPrep Subscription Plan\",\"col\":7}},{\"id\":\"tY9pJqO3Ni\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"TP Razorpay Settings\",\"col\":3}},{\"id\":\"TeJk_IqFsl\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Razorpay Payment\",\"col\":6}},{\"id\":\"kQ6FbIvWid\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Razorpay Order\",\"col\":6}},{\"id\":\"jLskP8NN4w\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Razorpay Webhook Log\",\"col\":4}},{\"id\":\"yUiBAUjNec\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Razorpay Refund\",\"col\":4}},{\"id\":\"2wZJxXhGUg\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Razorpay API Log\",\"col\":4}}]",
+ "creation": "2026-10-08 22:02:13.323819",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "expenses",
+ "idx": 0,
+ "indicator_color": "",
+ "is_hidden": 0,
+ "label": "Subscriptions & Payments",
+ "links": [],
+ "modified": "2026-11-26 22:53:16.321602",
+ "modified_by": "Administrator",
+ "module": "Topperprep",
+ "name": "Subscriptions & Payments",
+ "number_cards": [
+  {
+   "label": "TopperPrep Subscription Plan",
+   "number_card_name": "TopperPrep Subscription Plan"
+  },
+  {
+   "label": "Razorpay API Log",
+   "number_card_name": "Razorpay API Log"
+  },
+  {
+   "label": "Razorpay Webhook Log",
+   "number_card_name": "Razorpay Webhook Log"
+  },
+  {
+   "label": "Razorpay Refund",
+   "number_card_name": "Razorpay Refund"
+  },
+  {
+   "label": "Razorpay Payment",
+   "number_card_name": "Razorpay Payment"
+  },
+  {
+   "label": "Razorpay Order",
+   "number_card_name": "Razorpay Order"
+  }
+ ],
+ "owner": "Administrator",
+ "parent_page": "TopperPrep",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [],
+ "sequence_id": 32.0,
+ "shortcuts": [
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "TP Razorpay Settings",
+   "link_to": "TP Razorpay Settings",
+   "type": "DocType"
+  }
+ ],
+ "title": "Subscriptions & Payments"
+}

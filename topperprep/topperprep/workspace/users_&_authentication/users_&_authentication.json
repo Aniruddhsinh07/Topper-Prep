@@ -1,0 +1,64 @@
+{
+ "charts": [],
+ "content": "[{\"id\":\"o3Qhvf-3JG\",\"type\":\"paragraph\",\"data\":{\"text\":\"<span class=\\\"h3\\\">Users &amp; Authentication&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>\",\"col\":12}},{\"id\":\"Tzk7cDq2mp\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Institutes Users\",\"col\":4}},{\"id\":\"B5CNXonlk7\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Students Users\",\"col\":4}},{\"id\":\"cPLAitaGIf\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"OTP Verifications\",\"col\":4}},{\"id\":\"2_XW9HnZ7U\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Students\",\"col\":4}},{\"id\":\"I8B4jRT-dO\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Institute\",\"col\":4}},{\"id\":\"boKtcNrHIj\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Institute Students\",\"col\":4}}]",
+ "creation": "2026-09-25 22:00:17.273608",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "users",
+ "idx": 0,
+ "indicator_color": "green",
+ "is_hidden": 0,
+ "label": "Users & Authentication",
+ "links": [],
+ "modified": "2026-11-26 22:49:11.493979",
+ "modified_by": "Administrator",
+ "module": "Topperprep",
+ "name": "Users & Authentication",
+ "number_cards": [
+  {
+   "label": "Institute Students",
+   "number_card_name": "Institute Students"
+  },
+  {
+   "label": "Students Users",
+   "number_card_name": "Students Users"
+  },
+  {
+   "label": "Institutes Users",
+   "number_card_name": "Institutes Users"
+  },
+  {
+   "label": "Students",
+   "number_card_name": "Students"
+  },
+  {
+   "label": "OTP Verifications",
+   "number_card_name": "OTP Verifications"
+  },
+  {
+   "label": "Institute",
+   "number_card_name": "Institutes"
+  }
+ ],
+ "owner": "Administrator",
+ "parent_page": "TopperPrep",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [
+  {
+   "role": "Student"
+  },
+  {
+   "role": "Institute"
+  },
+  {
+   "role": "System Manager"
+  }
+ ],
+ "sequence_id": 1.1,
+ "shortcuts": [],
+ "title": "Users & Authentication"
+}
