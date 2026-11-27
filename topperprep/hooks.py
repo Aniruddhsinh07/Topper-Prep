@@ -11,6 +11,21 @@ scheduler_events = {
         "topperprep.api.account_deletion.delete_inactive_accounts"
     ]
 }
+
+fixtures = [
+    {
+        "dt": "Number Card",
+        "filters": [
+            ["module", "=", "Topperprep"]
+        ]
+    },
+    {
+        "dt": "Dashboard Chart",
+        "filters": [
+            ["module", "=", "Topperprep"]
+        ]
+    }
+]
 # Apps
 # ------------------
 # on_login = "topperprep.api.auth.check_single_session"
